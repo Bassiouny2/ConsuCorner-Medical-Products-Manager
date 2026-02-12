@@ -1,0 +1,79 @@
+.cmp-container,
+.cmp-container * {
+  box-sizing: border-box;
+}
+
+.cmp-container {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, sans-serif;
+  margin: 32px auto;
+}
+
+.cmp-container .cmp-h1 {
+  letter-spacing: -0.02em;
+}
+
+.cmp-container select.cmp-select,
+.cmp-container input.cmp-input,
+.cmp-container textarea.cmp-textarea {
+  max-width: 100%;
+  width: 100%;
+}
+
+.cmp-container select.cmp-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 20 20'%3E%3Cpath fill='%2364748b' d='M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4Z'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 14px center !important;
+  background-size: 16px 16px !important;
+  padding-right: 44px;
+}
+
+.cmp-container select.cmp-select[multiple] {
+  appearance: auto;
+  -webkit-appearance: auto;
+  background-image: none !important;
+  padding-right: 15px;
+  min-height: 140px;
+}
+
+.cmp-container .cmp-choice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cmp-container .cmp-choice-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid #e6eaf0;
+  background: #ffffff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color 150ms ease, box-shadow 150ms ease, background 150ms ease;
+}
+
+.cmp-container .cmp-choice-item:hover {
+  background: #f8fafc;
+  border-color: #d7dce5;
+}
+
+.cmp-container .cmp-choice-control {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: #3b82f6;
+}
+
+.cmp-container .cmp-choice-label {
+  color: #0f172a;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .cmp-container {
+    margin: 18px 12px;
+  }
+}

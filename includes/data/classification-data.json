@@ -1,0 +1,962 @@
+{
+  "ophthalmology": {
+    "name": "Ophthalmology",
+    "categories": {
+      "diagnostic": {
+        "name": "Diagnostic Equipment",
+        "toolTypes": {
+          "lenses": {
+            "name": "Lenses & Mirrors",
+            "subTypes": [
+              "Gonio Lens",
+              "Fundus Lens",
+              "Contact Lens",
+              "Indirect Lens",
+              "Goldman Lens",
+              "Slit Lamp Lens"
+            ]
+          },
+          "handheld": {
+            "name": "Handheld Examination Tools",
+            "subTypes": [
+              "Ophthalmoscope",
+              "Retinoscope",
+              "Penlight",
+              "Pupil Gauge",
+              "Transilluminator"
+            ]
+          },
+          "occluders": {
+            "name": "Occluders",
+            "subTypes": [
+              "Pediatric Occluder",
+              "Adult Occluder",
+              "Pinhole Occluder"
+            ]
+          },
+          "training": {
+            "name": "Training & Simulation",
+            "subTypes": [
+              "Trial Lens Set",
+              "Trial Frame",
+              "Prism Bar",
+              "Eye Model",
+              "Practice Eye"
+            ]
+          },
+          "testing": {
+            "name": "Testing & Screening Tools",
+            "subTypes": [
+              "Schirmer Test Strips",
+              "Fluorescein Strips",
+              "Eye Chart",
+              "Color Vision Test",
+              "Amsler Grid"
+            ]
+          },
+          "optical": {
+            "name": "Optical Components",
+            "subTypes": [
+              "Replacement Bulbs",
+              "Eyepieces",
+              "Optical Filters",
+              "Magnifying Loupes"
+            ]
+          }
+        }
+      },
+      "surgical": {
+        "name": "Surgical Instruments",
+        "toolTypes": {
+          "forceps": {
+            "name": "Forceps",
+            "subTypes": [
+              "Tying Forceps",
+              "Utility Forceps",
+              "Capsulorrhexis Forceps",
+              "IOL Forceps",
+              "Conjunctival Forceps",
+              "Corneal Forceps",
+              "Iris Forceps",
+              "Tissue Forceps"
+            ]
+          },
+          "scissors": {
+            "name": "Scissors",
+            "subTypes": [
+              "Corneal Scissors",
+              "Iris Scissors",
+              "Capsulotomy Scissors",
+              "Vannas Scissors",
+              "Westcott Scissors",
+              "Enucleation Scissors",
+              "Tenotomy Scissors"
+            ]
+          },
+          "hooks": {
+            "name": "Hooks & Manipulators",
+            "subTypes": [
+              "Sinskey Hook",
+              "Iris Hook",
+              "Lens Hook",
+              "Muscle Hook",
+              "Cyclodialysis Spatula",
+              "Manipulator"
+            ]
+          },
+          "trephines": {
+            "name": "Trephines & Blades",
+            "subTypes": [
+              "Keratome",
+              "MVR Blade",
+              "Crescent Knife",
+              "Slit Knife",
+              "Diamond Knife",
+              "Blade Breaker",
+              "Trephine"
+            ]
+          },
+          "speculums": {
+            "name": "Speculums & Retractors",
+            "subTypes": [
+              "Lid Speculum",
+              "Muscle Retractor",
+              "Iris Retractor",
+              "Desmarres Retractor"
+            ]
+          },
+          "cannulas": {
+            "name": "Cannulas",
+            "subTypes": [
+              "Irrigation Cannula",
+              "Aspiration Cannula",
+              "Simcoe Cannula",
+              "Hydrodissection Cannula",
+              "I/A Tip"
+            ]
+          },
+          "needleholders": {
+            "name": "Needle Holders",
+            "subTypes": [
+              "Castroviejo Needle Holder",
+              "Barraquer Needle Holder",
+              "Micro Needle Holder"
+            ]
+          },
+          "chalazion": {
+            "name": "Chalazion Curettes",
+            "subTypes": ["Chalazion Curette", "Meibomian Curette"]
+          },
+          "choppers": {
+            "name": "Choppers",
+            "subTypes": ["Phaco Chopper", "Nucleus Chopper"]
+          },
+          "handpieces": {
+            "name": "Hand Pieces",
+            "subTypes": [
+              "Phaco Handpiece",
+              "I/A Handpiece",
+              "Vitrectomy Handpiece"
+            ]
+          },
+          "lacrimal": {
+            "name": "Lacrimal Instruments",
+            "subTypes": [
+              "Lacrimal Probe",
+              "Lacrimal Dilator",
+              "Lacrimal Cannula",
+              "Punctum Dilator"
+            ]
+          },
+          "markers": {
+            "name": "Markers",
+            "subTypes": ["Corneal Marker", "Toric Marker", "Surgical Marker"]
+          },
+          "clamps": {
+            "name": "Clamps & Holders",
+            "subTypes": ["Chalazion Clamp", "Lid Clamp"]
+          },
+          "misc_surgical": {
+            "name": "Miscellaneous (Surgical)",
+            "subTypes": [
+              "IOL Injector",
+              "Capsular Tension Ring",
+              "Surgical Sponge",
+              "Other Instrument"
+            ]
+          },
+          "implants": {
+            "name": "Implants & Prosthetics",
+            "subTypes": [
+              "Intraocular Lens (IOL)",
+              "Punctal Plugs",
+              "Glaucoma Valve",
+              "Glaucoma Implant",
+              "Scleral Buckle"
+            ]
+          },
+          "sutures": {
+            "name": "Sutures",
+            "subTypes": [
+              "Nylon Suture",
+              "Vicryl Suture",
+              "Silk Suture",
+              "Prolene Suture"
+            ]
+          }
+        }
+      },
+      "consumables": {
+        "name": "Consumables",
+        "toolTypes": {
+          "ovd": {
+            "name": "Viscoelastic Solutions (OVD)",
+            "subTypes": ["Cohesive OVD", "Dispersive OVD", "Combination OVD"]
+          },
+          "solutions": {
+            "name": "Irrigation Solutions",
+            "subTypes": ["BSS (Balanced Salt Solution)", "BSS Plus"]
+          },
+          "dyes": {
+            "name": "Diagnostic Dyes & Solutions",
+            "subTypes": [
+              "Fluorescein Sodium",
+              "Rose Bengal",
+              "Trypan Blue",
+              "ICG (Indocyanine Green)"
+            ]
+          },
+          "anesthetics": {
+            "name": "Anesthetics & Medications",
+            "subTypes": [
+              "Topical Anesthetic Drops",
+              "Mydriatic Drops",
+              "Miotic Drops",
+              "Lidocaine Gel"
+            ]
+          },
+          "drapes": {
+            "name": "Surgical Drapes & Packs",
+            "subTypes": [
+              "Eye Drape",
+              "Eye Surgical Pack",
+              "Eye Pads",
+              "Eye Shield"
+            ]
+          },
+          "sponges": {
+            "name": "Sponges & Wipes",
+            "subTypes": [
+              "Eye Spears",
+              "Surgical Sponges",
+              "Weck-Cel Sponges",
+              "Lens Cleaning Wipes"
+            ]
+          },
+          "teststrips": {
+            "name": "Test Strips & Papers",
+            "subTypes": ["Schirmer Test Strips", "pH Paper", "Litmus Paper"]
+          }
+        }
+      }
+    }
+  },
+  "ent": {
+    "name": "ENT",
+    "categories": {
+      "diagnostic": {
+        "name": "Diagnostic Equipment",
+        "toolTypes": {
+          "otoscopes": {
+            "name": "Otoscopes",
+            "subTypes": [
+              "Handheld Otoscope",
+              "Pneumatic Otoscope",
+              "Video Otoscope"
+            ]
+          },
+          "speculums": {
+            "name": "Speculums (Diagnostic)",
+            "subTypes": ["Nasal Speculum", "Ear Speculum"]
+          },
+          "endoscopes": {
+            "name": "Endoscope Components",
+            "subTypes": [
+              "Rigid Endoscope",
+              "Flexible Endoscope",
+              "Endoscope Sheath",
+              "Light Cable"
+            ]
+          },
+          "mirrors": {
+            "name": "Mirrors & Reflectors",
+            "subTypes": ["Laryngeal Mirror", "Head Mirror", "Dental Mirror"]
+          },
+          "audiometry": {
+            "name": "Audiometry Tools",
+            "subTypes": ["Tuning Fork", "Tuning Fork Set"]
+          },
+          "exam_accessories": {
+            "name": "Examination Accessories",
+            "subTypes": ["Headlight", "Tongue Depressor Holder", "Penlight"]
+          }
+        }
+      },
+      "surgical": {
+        "name": "Surgical Instruments",
+        "toolTypes": {
+          "forceps": {
+            "name": "Forceps",
+            "subTypes": [
+              "Nasal Forceps",
+              "Ear Forceps",
+              "Throat Forceps",
+              "Biopsy Forceps",
+              "Foreign Body Forceps",
+              "Tissue Forceps"
+            ]
+          },
+          "scissors": {
+            "name": "Scissors",
+            "subTypes": [
+              "Turbinate Scissors",
+              "Metzenbaum Scissors",
+              "Tonsil Scissors",
+              "Iris Scissors"
+            ]
+          },
+          "curettes": {
+            "name": "Curettes",
+            "subTypes": ["Ear Curette", "Adenoid Curette", "Sinus Curette"]
+          },
+          "dissectors": {
+            "name": "Dissectors",
+            "subTypes": [
+              "Tonsil Knife",
+              "Sickle Knife",
+              "Elevator",
+              "Septum Elevator"
+            ]
+          },
+          "suction": {
+            "name": "Suction Devices",
+            "subTypes": [
+              "Frazier Suction",
+              "Yankauer Suction",
+              "Baron Suction",
+              "Flexible Suction Tube"
+            ]
+          },
+          "speculums_surgical": {
+            "name": "Speculums & Retractors (Surgical)",
+            "subTypes": [
+              "Nasal Speculum",
+              "Ear Speculum",
+              "Tongue Retractor",
+              "Cheek Retractor"
+            ]
+          },
+          "mouth_gag": {
+            "name": "Mouth Gag",
+            "subTypes": ["Boyle-Davis Gag", "Jennings Gag", "Davis Gag"]
+          },
+          "micro": {
+            "name": "Microinstruments",
+            "subTypes": [
+              "Micro Ear Hooks",
+              "Micro Forceps",
+              "Micro Scissors",
+              "Stapes Instruments"
+            ]
+          },
+          "rasps": {
+            "name": "Rasps & Saws",
+            "subTypes": ["Nasal Rasp", "Bone Rasp", "Septal Chisel"]
+          },
+          "needleholders": {
+            "name": "Needle Holders",
+            "subTypes": ["Needle Holder", "Micro Needle Holder"]
+          },
+          "clamps": {
+            "name": "Clamps",
+            "subTypes": ["Tonsil Clamp", "Polypus Snare"]
+          },
+          "probes": {
+            "name": "Probes & Dilators",
+            "subTypes": [
+              "Eustachian Tube Catheter",
+              "Lacrimal Probe",
+              "Bowman Probe"
+            ]
+          },
+          "misc_surgical": {
+            "name": "Miscellaneous (Surgical)",
+            "subTypes": ["Other Instrument"]
+          }
+        }
+      },
+      "consumables": {
+        "name": "Consumables",
+        "toolTypes": {
+          "packing": {
+            "name": "Nasal Packing",
+            "subTypes": [
+              "Nasal Tampon",
+              "Nasal Packing Gauze",
+              "Nasal Packing Foam",
+              "Epistaxis Balloon"
+            ]
+          },
+          "ear": {
+            "name": "Ear Supplies",
+            "subTypes": ["Ear Drops", "Ear Wicks", "Cotton Pledgets"]
+          },
+          "throat": {
+            "name": "Throat Supplies",
+            "subTypes": ["Throat Pack", "Tonsil Sponge", "Throat Swabs"]
+          },
+          "endoscopy": {
+            "name": "Endoscopy Supplies",
+            "subTypes": [
+              "Anti-Fog Solution",
+              "Cleaning Brushes",
+              "Sterilization Solution"
+            ]
+          },
+          "dressings": {
+            "name": "Dressings",
+            "subTypes": ["Nasal Splint", "Mustache Dressing", "Ear Dressing"]
+          }
+        }
+      }
+    }
+  },
+  "dermatology": {
+    "name": "Dermatology",
+    "categories": {
+      "diagnostic": {
+        "name": "Diagnostic Equipment",
+        "toolTypes": {
+          "dermatoscopes": {
+            "name": "Dermatoscopes",
+            "subTypes": [
+              "Handheld Dermatoscope",
+              "Digital Dermatoscope",
+              "Smartphone Dermatoscope"
+            ]
+          },
+          "uv": {
+            "name": "UV & Light Examination",
+            "subTypes": ["Wood's Lamp", "Blue Light"]
+          },
+          "measurement": {
+            "name": "Measurement Tools",
+            "subTypes": ["Skin Caliper", "Melanin Meter"]
+          }
+        }
+      },
+      "surgical": {
+        "name": "Surgical Instruments",
+        "toolTypes": {
+          "biopsy_punches": {
+            "name": "Biopsy Punches",
+            "subTypes": ["Biopsy Punch", "Disposable Biopsy Punch Set"]
+          },
+          "biopsy": {
+            "name": "Biopsy Instruments",
+            "subTypes": [
+              "Shave Biopsy Blade",
+              "Biopsy Forceps",
+              "Skin Biopsy Scissors"
+            ]
+          },
+          "extraction": {
+            "name": "Extraction Tools",
+            "subTypes": ["Comedone Extractor", "Blackhead Remover"]
+          },
+          "curettes": {
+            "name": "Curettes",
+            "subTypes": [
+              "Sharp Ring Curette",
+              "Blunt Ring Curette",
+              "Fox Curette",
+              "Disposable Curette"
+            ]
+          },
+          "cryo": {
+            "name": "Cryotherapy",
+            "subTypes": ["Cryo Gun", "Cryotherapy Probe", "Cryo Spray Nozzle"]
+          },
+          "scissors": {
+            "name": "Surgical Scissors",
+            "subTypes": [
+              "Iris Scissors",
+              "Metzenbaum Scissors",
+              "Surgical Scissors"
+            ]
+          },
+          "scalpels": {
+            "name": "Scalpels & Blades",
+            "subTypes": [
+              "Scalpel Handle",
+              "Scalpel Blades",
+              "Dermablade",
+              "Safety Scalpel"
+            ]
+          },
+          "clamps": {
+            "name": "Clamps",
+            "subTypes": ["Chalazion Clamp", "Skin Tag Remover"]
+          },
+          "needleholders": {
+            "name": "Needle Holders",
+            "subTypes": ["Needle Holder", "Micro Needle Holder"]
+          },
+          "forceps": {
+            "name": "Forceps",
+            "subTypes": ["Tissue Forceps", "Splinter Forceps"]
+          },
+          "microneedling": {
+            "name": "Microneedling",
+            "subTypes": [
+              "Derma Roller",
+              "Microneedling Pen",
+              "Microneedling Cartridges"
+            ]
+          },
+          "injection": {
+            "name": "Injection Tools",
+            "subTypes": [
+              "Dermal Injector",
+              "Mesotherapy Gun",
+              "Blunt Tip Cannula"
+            ]
+          }
+        }
+      },
+      "consumables": {
+        "name": "Consumables",
+        "toolTypes": {
+          "anesthetics": {
+            "name": "Topical Anesthetics",
+            "subTypes": ["EMLA Cream", "Lidocaine Gel", "Benzocaine Gel"]
+          },
+          "peels": {
+            "name": "Chemical Peels",
+            "subTypes": [
+              "Glycolic Acid Peel",
+              "Salicylic Acid Peel",
+              "TCA Peel",
+              "Jessner's Solution"
+            ]
+          },
+          "antiseptics": {
+            "name": "Antiseptic Solutions",
+            "subTypes": [
+              "Chlorhexidine",
+              "Betadine Solution",
+              "Alcohol",
+              "Hydrogen Peroxide"
+            ]
+          },
+          "fillers": {
+            "name": "Fillers & Injectables",
+            "subTypes": ["Hyaluronic Acid Filler", "PDO Threads"]
+          },
+          "dressings": {
+            "name": "Dressings & Bandages",
+            "subTypes": [
+              "Sterile Gauze",
+              "Non-Adhesive Dressing",
+              "Adhesive Strips",
+              "Transparent Film Dressing",
+              "Hydrocolloid Dressing",
+              "Silicone Gel Sheets"
+            ]
+          },
+          "swabs": {
+            "name": "Swabs & Applicators",
+            "subTypes": [
+              "Sterile Cotton Swabs",
+              "Wooden Applicators",
+              "Foam Applicators"
+            ]
+          },
+          "needles": {
+            "name": "Needles & Syringes",
+            "subTypes": [
+              "Insulin Syringe",
+              "Luer Lock Syringe",
+              "Injection Needles",
+              "Blunt Cannula"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "proctology": {
+    "name": "Proctology",
+    "categories": {
+      "diagnostic": {
+        "name": "Diagnostic Equipment",
+        "toolTypes": {
+          "anoscopes": {
+            "name": "Anoscopes",
+            "subTypes": ["Disposable Anoscope", "Reusable Anoscope"]
+          },
+          "proctoscopes": {
+            "name": "Proctoscopes",
+            "subTypes": ["Rigid Proctoscope", "Illuminated Proctoscope"]
+          },
+          "sigmoidoscopes": {
+            "name": "Sigmoidoscopes",
+            "subTypes": ["Rigid Sigmoidoscope"]
+          },
+          "exam": {
+            "name": "Examination Tools",
+            "subTypes": [
+              "Rectal Speculum",
+              "Digital Examination Gloves",
+              "Fecal Occult Blood Test Kit"
+            ]
+          }
+        }
+      },
+      "surgical": {
+        "name": "Surgical Instruments",
+        "toolTypes": {
+          "hemorrhoid": {
+            "name": "Hemorrhoid Treatment",
+            "subTypes": [
+              "Hemorrhoid Ligator",
+              "Rubber Band Applicator",
+              "Hemorrhoid Clamp"
+            ]
+          },
+          "biopsy": {
+            "name": "Biopsy Instruments",
+            "subTypes": ["Rectal Biopsy Forceps", "Biopsy Punch", "Polyp Snare"]
+          },
+          "probes": {
+            "name": "Probes & Dilators",
+            "subTypes": ["Fistula Probe", "Anal Dilator", "Rectal Dilator"]
+          },
+          "retractors": {
+            "name": "Retractors",
+            "subTypes": ["Rectal Retractor", "Anal Retractor"]
+          },
+          "suction": {
+            "name": "Suction",
+            "subTypes": ["Rectal Suction Tip", "Frazier Suction"]
+          },
+          "forceps": {
+            "name": "Forceps",
+            "subTypes": ["Tissue Forceps", "Allis Forceps", "Sponge Forceps"]
+          },
+          "scissors": {
+            "name": "Scissors",
+            "subTypes": ["Operating Scissors", "Metzenbaum Scissors"]
+          }
+        }
+      },
+      "consumables": {
+        "name": "Consumables",
+        "toolTypes": {
+          "prep": {
+            "name": "Bowel Preparation",
+            "subTypes": ["Enema Kit", "Enema Solution", "Lubricant Gel"]
+          },
+          "hemorrhoid_supplies": {
+            "name": "Hemorrhoid Treatment Supplies",
+            "subTypes": ["Rubber Bands", "Hemorrhoid Suppositories"]
+          },
+          "dressings": {
+            "name": "Dressings & Pads",
+            "subTypes": ["Gauze Pads", "Rectal Pads", "Anal Dressing"]
+          },
+          "specimen": {
+            "name": "Specimen Collection",
+            "subTypes": ["Fecal Collection Container", "Biopsy Container"]
+          }
+        }
+      }
+    }
+  },
+  "gynecology": {
+    "name": "Gynecology",
+    "categories": {
+      "diagnostic": {
+        "name": "Diagnostic Equipment",
+        "toolTypes": {
+          "speculums": {
+            "name": "Retractor/Speculum",
+            "subTypes": [
+              "Graves Speculum",
+              "Pederson Speculum",
+              "Cusco Speculum",
+              "Disposable Speculum",
+              "Vaginal Retractor"
+            ]
+          },
+          "dilators": {
+            "name": "Dilators",
+            "subTypes": ["Uterine Sound", "Cervical Dilator", "Vaginal Dilator"]
+          },
+          "tenaculums": {
+            "name": "Tenaculums",
+            "subTypes": ["Tenaculum", "Volsellum Forceps"]
+          },
+          "fetal": {
+            "name": "Fetal Monitoring",
+            "subTypes": ["Fetal Doppler", "Doppler Probe", "Pinard Stethoscope"]
+          },
+          "colposcopy": {
+            "name": "Colposcopy Accessories",
+            "subTypes": ["Colposcope Filter", "Colposcope Bulb"]
+          },
+          "ultrasound": {
+            "name": "Ultrasound Accessories",
+            "subTypes": ["Transvaginal Probe Cover", "Ultrasound Gel"]
+          }
+        }
+      },
+      "surgical": {
+        "name": "Surgical Instruments",
+        "toolTypes": {
+          "biopsy": {
+            "name": "Biopsy Instruments",
+            "subTypes": [
+              "Endometrial Biopsy Curette",
+              "Cervical Biopsy Forceps",
+              "Punch Biopsy"
+            ]
+          },
+          "forceps": {
+            "name": "Forceps",
+            "subTypes": [
+              "Uterine Forceps",
+              "Ovum Forceps",
+              "Placenta Forceps",
+              "Sponge Forceps",
+              "Dressing Forceps",
+              "Tissue Forceps"
+            ]
+          },
+          "curette": {
+            "name": "Curette",
+            "subTypes": ["Uterine Curette", "Endocervical Curette"]
+          },
+          "scissors": {
+            "name": "Scissors",
+            "subTypes": [
+              "Episiotomy Scissors",
+              "Uterine Scissors",
+              "Bandage Scissors",
+              "Umbilical Scissors"
+            ]
+          },
+          "clamps": {
+            "name": "Clamps",
+            "subTypes": [
+              "Cervical Clamp",
+              "Myoma Screw",
+              "Uterine Tenaculum",
+              "Umbilical Clamp"
+            ]
+          },
+          "needleholders": {
+            "name": "Needle Holders",
+            "subTypes": ["Needle Holder"]
+          },
+          "hooks": {
+            "name": "Hooks & Extractors",
+            "subTypes": ["IUD Removal Hook", "Placenta Extractor"]
+          },
+          "misc_surgical": {
+            "name": "Miscellaneous (Surgical)",
+            "subTypes": ["Other Instrument"]
+          }
+        }
+      },
+      "consumables": {
+        "name": "Consumables",
+        "toolTypes": {
+          "iud": {
+            "name": "IUD Devices",
+            "subTypes": ["Copper IUD", "Hormonal IUD"]
+          },
+          "iud_kits": {
+            "name": "IUD Insertion Kits",
+            "subTypes": ["IUD Inserter", "IUD Insertion Kit"]
+          },
+          "antiseptics": {
+            "name": "Antiseptic Solutions",
+            "subTypes": [
+              "Betadine Solution",
+              "Chlorhexidine",
+              "Acetic Acid",
+              "Lugol's Iodine"
+            ]
+          },
+          "swabs": {
+            "name": "Swabs & Specimen Collection",
+            "subTypes": [
+              "Pap Smear Kit",
+              "Cytobrush",
+              "Cervical Spatula",
+              "Vaginal Swabs",
+              "Endocervical Swabs",
+              "Cotton Applicators"
+            ]
+          },
+          "pregnancy": {
+            "name": "Pregnancy & Ovulation Tests",
+            "subTypes": [
+              "Pregnancy Test",
+              "Ovulation Test Kit",
+              "Fertility Monitor"
+            ]
+          },
+          "contraceptives": {
+            "name": "Contraceptives",
+            "subTypes": [
+              "Condoms",
+              "Diaphragm",
+              "Cervical Cap",
+              "Contraceptive Sponge"
+            ]
+          },
+          "vaginal": {
+            "name": "Vaginal Products",
+            "subTypes": ["Vaginal Cream Applicator", "Vaginal Suppository"]
+          },
+          "obstetric": {
+            "name": "Obstetric Supplies",
+            "subTypes": [
+              "Umbilical Cord Clamp",
+              "Episiotomy Repair Kit",
+              "Perineal Pad"
+            ]
+          },
+          "dressings": {
+            "name": "Dressings",
+            "subTypes": ["Sterile Gauze", "Maternity Pads", "Breast Pads"]
+          }
+        }
+      }
+    }
+  },
+  "or_consumables": {
+    "name": "OR Consumables",
+    "categories": null,
+    "toolTypes": {
+      "drapes": {
+        "name": "Surgical Drapes & Covers",
+        "subTypes": [
+          "Fenestrated Drape",
+          "Plain Drape",
+          "Instrument Table Cover",
+          "Equipment Cover",
+          "Mayo Stand Cover",
+          "Split Sheet",
+          "Laparotomy Sheet",
+          "Universal Drape Pack"
+        ]
+      },
+      "gowns": {
+        "name": "Surgical Gowns",
+        "subTypes": [
+          "Sterile Surgical Gown",
+          "Non-sterile Isolation Gown",
+          "Disposable Gown",
+          "Reusable Gown"
+        ]
+      },
+      "gloves": {
+        "name": "Surgical Gloves",
+        "subTypes": [
+          "Latex Surgical Gloves",
+          "Nitrile Surgical Gloves",
+          "Vinyl Examination Gloves",
+          "Double Gloving System",
+          "Orthopedic Gloves"
+        ]
+      },
+      "masks": {
+        "name": "Masks & Respiratory Protection",
+        "subTypes": [
+          "Surgical Mask",
+          "N95 Respirator",
+          "FFP2 Mask",
+          "FFP3 Mask",
+          "Face Shield"
+        ]
+      },
+      "headcovers": {
+        "name": "Head Covers",
+        "subTypes": ["Bouffant Cap", "Surgical Cap", "Hood", "Beard Cover"]
+      },
+      "footwear": {
+        "name": "Protective Footwear",
+        "subTypes": ["Shoe Covers", "Boot Covers", "Sleeve Covers"]
+      },
+      "pouches": {
+        "name": "Sterilization Pouches & Wraps",
+        "subTypes": [
+          "Self-Seal Sterilization Pouch",
+          "Gusseted Pouch",
+          "Sterilization Wrap",
+          "Crepe Paper Wrap"
+        ]
+      },
+      "indicators": {
+        "name": "Sterilization Indicators",
+        "subTypes": [
+          "Autoclave Tape",
+          "Chemical Indicator Strips",
+          "Biological Indicator",
+          "Bowie-Dick Test Pack"
+        ]
+      },
+      "skinprep": {
+        "name": "Skin Prep & Antiseptics",
+        "subTypes": [
+          "Prep Pad",
+          "Skin Marker",
+          "ChloraPrep Applicator",
+          "DuraPrep Applicator"
+        ]
+      },
+      "shaving": {
+        "name": "Shaving & Hair Removal",
+        "subTypes": ["Disposable Razor", "Electric Clipper Blades"]
+      },
+      "sponges": {
+        "name": "Surgical Sponges",
+        "subTypes": [
+          "Gauze Sponge",
+          "X-Ray Detectable Sponge",
+          "Lap Sponge",
+          "Abdominal Pad",
+          "Tonsil Sponge",
+          "Neuro Patties"
+        ]
+      },
+      "towels": {
+        "name": "Surgical Towels",
+        "subTypes": ["Surgical Towel", "Huck Towel"]
+      },
+      "tapes": {
+        "name": "Adhesive Tapes",
+        "subTypes": [
+          "Surgical Tape",
+          "Transpore Tape",
+          "Micropore Tape",
+          "Zinc Oxide Tape",
+          "Elastic Adhesive Bandage"
+        ]
+      }
+    }
+  }
+}
